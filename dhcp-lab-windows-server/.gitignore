@@ -1,1 +1,6 @@
 
+*.bak
+*.tmp
+*.vmx.lck
+Thumbs.db
+.DS_Store
