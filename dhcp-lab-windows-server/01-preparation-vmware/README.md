@@ -28,13 +28,11 @@ Virtual Network Editor → Add Network → Host-only →
 | SRV-FSBM01 | VMnet2 | VMnet3 |
 | FSBMPC001 | VMnet2 | — |
 
-![MAC](screenshots/mac-addresses.jpeg)
-
 
 ### 3. MAC relevées (pour identification dans Windows)
 | VM | Carte | MAC |
 |---|---|---|
-| SRV-FSBM01 | NIC1 | AA:BB:CC:... |
-| SRV-FSBM01 | NIC2 | AA:BB:CC:... |
-| FSBMPC001 | Eth0 | AA:BB:CC:... |
+| SRV-FSBM01 | NIC1 | 0800274C82B3 |
+| SRV-FSBM01 | NIC2 | 080027EEA39A |
+| FSBMPC001 | Eth0 | 080027A68EBB |
 
