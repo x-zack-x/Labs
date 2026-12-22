@@ -14,7 +14,7 @@ Créer la première étendue et vérifier qu'un client obtient une IP + options.
 | 006 DNS | 192.168.59.10 |
 | 015 Domaine | fsbm.local |
 
-![Assistant Nouvelle étendue](screenshots/new-scope-range.png)
+![Assistant Nouvelle étendue](screenshots/new-scope-range.jpeg)
 *Page « Plage d'adresses IP »*
 
 
